@@ -1,5 +1,5 @@
 // Opens from the saved copy at once, and fetches any update for the next visit.
-const CACHE = 'quintal-1';
+const CACHE = 'quintal-2';
 const FILES = ['./', 'manifest.json', 'fredoka.woff2', 'icon-180.png', 'icon-192.png', 'icon-512.png'];
 
 self.addEventListener('install', e => {
